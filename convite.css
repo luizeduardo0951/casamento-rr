@@ -1,0 +1,44 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 100vh;   
+    background-color:rgb(255, 255, 255) ;
+}
+
+.img-cvt img{
+    display: flex;
+    align-items: center;
+    height: 43rem;
+
+}
+
+.img-cvt{
+    display: flex;
+    justify-content: center;
+}
+
+.img-cvt img{
+    height: 43rem;
+}
+
+.btn-ivs{
+    position: absolute;
+
+    /* Centraliza */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    /* Tamanho da área clicável */
+    width: 200px;
+    height: 200px;
+
+    /* Invisível */
+    background:transparent;
+    border: none;
+    cursor: pointer;
+    border-radius: 50%;
+}
